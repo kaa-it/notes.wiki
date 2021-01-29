@@ -2,7 +2,7 @@
 
 2) In actix_rt:
 
-
+    
     `#[derive(Clone, Debug)]`
     `pub struct System {`
         `id: usize,`
