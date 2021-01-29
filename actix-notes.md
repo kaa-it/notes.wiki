@@ -2,6 +2,11 @@
 
 2) In actix_rt:
 
+    `use crate::{`
+        `builder::{Builder, SystemRunner},`
+        `worker::Worker,`
+    `};`
+ 
     
     `#[derive(Clone, Debug)]`
     `pub struct System {`
@@ -15,4 +20,10 @@
     `pub fn new(name: impl Into<Cow<'static, str>>) -> SystemRunner {`
         `Self::builder().name(name).build()`
     `}`
+
+    `pub fn builder() -> Builder {`
+        `Builder::new()`
+    `}`
+
+    
     
