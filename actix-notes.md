@@ -2,17 +2,17 @@
 
 2) In actix_rt:
 
-    
-#[derive(Clone, Debug)]
-pub struct System {
-    id: usize,
-    sys_tx: mpsc::UnboundedSender<SystemCommand>,
-    // TODO: which worker is this exactly
-    worker: Worker,
-}
 
-#[allow(clippy::new_ret_no_self)]
-pub fn new(name: impl Into<Cow<'static, str>>) -> SystemRunner {
-    Self::builder().name(name).build()
-}
+    #[derive(Clone, Debug)]
+    pub struct System {
+        id: usize,
+        sys_tx: mpsc::UnboundedSender<SystemCommand>,
+        // TODO: which worker is this exactly
+        worker: Worker,
+    }
+
+    #[allow(clippy::new_ret_no_self)]
+    pub fn new(name: impl Into<Cow<'static, str>>) -> SystemRunner {
+        Self::builder().name(name).build()
+    }
     
