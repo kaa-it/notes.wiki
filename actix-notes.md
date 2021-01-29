@@ -2,6 +2,7 @@
 
 2) In actix_rt:
 
+    
 #[derive(Clone, Debug)]
 pub struct System {
     id: usize,
@@ -14,3 +15,4 @@ pub struct System {
 pub fn new(name: impl Into<Cow<'static, str>>) -> SystemRunner {
     Self::builder().name(name).build()
 }
+    
